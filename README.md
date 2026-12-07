@@ -18,12 +18,18 @@ A separate side-scrolling game prototype. The GitHub repository currently contai
 
 - [CCG2D source repository (private)](https://github.com/JuicyGamesStudio/CCG2D)
 
+### Cupcake Girl Candy Breaker
+A separate Unity game project.
+
+- [Candy Breaker source repository (private)](https://github.com/JuicyGamesStudio/CupcakeGirl-CandyBreaker-Unity)
+
 ## Repository guide
 
 | Repository | Purpose |
 | --- | --- |
 | `CupcakeMatchQuest-Godot` | Active Match Quest source and development |
 | `CCG2D` | Separate Godot 4 side-scroller prototype |
+| `CupcakeGirl-CandyBreaker-Unity` | Separate Unity game project |
 | `JuicyGames` | Public studio overview and links (this repository) |
 
 ## Note
